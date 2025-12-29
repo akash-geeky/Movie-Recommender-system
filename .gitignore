@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+similarity.pkl
+movie_dict.pkl
+movie_list.pkl
